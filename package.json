@@ -1,0 +1,9 @@
+{
+  "name": "stitching-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mr. Tailor tailoring shop website (static, no build step)",
+  "scripts": {
+    "dev": "npx --yes serve . -l 8080"
+  }
+}
