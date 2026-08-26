@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Products — Mr. Tailor</title>
+    <meta
+      name="description"
+      content="See all the custom shirts, trousers, and tailoring services Mr. Tailor offers."
+    />
+    <link rel="icon" href="/img/needlewebicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/public/styles/tokens.css" />
+    <link rel="stylesheet" href="/public/styles/base.css" />
+    <link rel="stylesheet" href="/public/styles/catalog.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <img src="/img/clothing.png" alt="" width="36" height="36" />
+          <span>Mr. Tailor</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <i class="ri-menu-3-line" aria-hidden="true"></i>
+          <span class="visually-hidden">Toggle menu</span>
+        </button>
+        <div class="nav-links" id="primary-nav">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#work">Popular Products</a>
+          <a href="catalog.html">All Products</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#testimonials">Reviews</a>
+          <a href="index.html#contact">Contact</a>
+          <a class="btn btn-primary nav-cta" href="https://wa.me/919728541543" target="_blank" rel="noopener">
+            WhatsApp Us <i class="ri-whatsapp-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section catalog-hero">
+        <div class="section-inner">
+          <div class="section-head">
+            <p class="section-eyebrow">All Products</p>
+            <h2>All Our Products</h2>
+            <p>
+              Tap on any item below to see more, or message us on WhatsApp
+              to order.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="section-inner">
+          <ul class="catalog-grid" data-catalog-grid></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Mr. Tailor</h2>
+          <p>Custom-made clothes, made to fit you.</p>
+          <a class="btn btn-primary" href="https://wa.me/919728541543" target="_blank" rel="noopener">
+            <i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp Us
+          </a>
+        </div>
+        <div class="footer-col">
+          <h3>Opening Hours</h3>
+          <p><i class="ri-time-line" aria-hidden="true"></i> Monday – Saturday, 9am – 9pm</p>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p><i class="ri-map-pin-line" aria-hidden="true"></i> Bahu Akbarpur, Rohtak, Haryana, India</p>
+          <p>
+            <i class="ri-mail-line" aria-hidden="true"></i>
+            <a href="mailto:kkharoliya20@gmail.com">kkharoliya20@gmail.com</a>
+          </p>
+          <p><i class="ri-phone-line" aria-hidden="true"></i> +91 97285 41543</p>
+        </div>
+      </div>
+      <div class="footer-social">
+        <a href="https://facebook.com/kuldeep.kharoliya.144/" target="_blank" rel="noopener" aria-label="Facebook">
+          <i class="ri-facebook-fill" aria-hidden="true"></i>
+        </a>
+        <a href="https://instagram.com/kharoliya_01/" target="_blank" rel="noopener" aria-label="Instagram">
+          <i class="ri-instagram-line" aria-hidden="true"></i>
+        </a>
+        <a href="https://wa.me/919728541543" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <i class="ri-whatsapp-line" aria-hidden="true"></i>
+        </a>
+        <a href="https://t.me/Kharoliya01" target="_blank" rel="noopener" aria-label="Telegram">
+          <i class="ri-telegram-line" aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="footer-copyright">© Mr. Tailor. All rights reserved.</p>
+    </footer>
+
+    <dialog id="item-dialog" class="item-dialog">
+      <form method="dialog" class="item-dialog-close">
+        <button type="submit" aria-label="Close">
+          <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+      </form>
+      <div class="item-dialog-body"></div>
+    </dialog>
+
+    <script type="module" src="/public/scripts/catalog-page.js"></script>
+  </body>
+</html>

@@ -3,296 +3,179 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mr.Tailor - A cloth stitching shop</title>
-    <link rel="stylesheet" href="/public/styles/style.css" />
-    <link rel="web icon" href="/img/needlewebicon.png" />
+    <title>Mr. Tailor — Custom Clothes in Rohtak</title>
+    <meta
+      name="description"
+      content="Mr. Tailor makes custom shirts, trousers, and suits in Rohtak, Haryana."
+    />
+    <link rel="icon" href="/img/needlewebicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-    rel="stylesheet"
-/>
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/public/styles/tokens.css" />
+    <link rel="stylesheet" href="/public/styles/base.css" />
+    <link rel="stylesheet" href="/public/styles/home.css" />
   </head>
-
-  <body data-scroll-container>
-    <section class="homeSec" id="homeSec">
-      <header>
-        <nav>
-          <div class="leftnav">
-           <a href="index.html">
-           <img src="/img/clothing.png" alt="logo" /></a>
-          </div>
-          <div class="centernav">
-            <a href="#homeSec">
-              <li class="navitems">
-                Home &nbsp;<i class="fa-brands fa-heart-awesome"></i>
-              </li>
-            </a>
-            <a href="#menuSec">
-              <li class="navitems">
-                Menu &nbsp; <i class="ri-menu-3-line"></i>
-              </li>
-            </a>
-            <a href="#aboutSec">
-              <li class="navitems">
-                About Us &nbsp;<i class="fa-solid fa-users"></i>
-              </li>
-            </a>
-            <!-- <a href="#productSec">
-              <li class="navitems">
-                Products &nbsp; <i class="ri-truck-line"></i>
-              </li>
-            </a> -->
-            <a href="#reviewSec">
-              <li class="navitems">
-                Reviews &nbsp; <i class="ri-message-3-line"></i>
-              </li>
-            </a>
-          </div>
-          <div class="rightnav">
-            <button class="login">
-              <a href="/public/markup files/login.html" target="_blank">
-                Log in &nbsp; <i class="fa-solid fa-user-tie"></i
-              ></a>
-            </button>
-
-            <button class="logout out" onclick="logoutFun()">
-              <a href="https://stitchingshop.netlify.app" >
-                Log out &nbsp; <i class="fa-solid fa-user-tie"></i
-              ></a>
-            </button>
-
-            <button class="ham" onclick="showhamcontent()">
-              <i class="fa-solid fa-bars"></i>
-            </button>
-            <div class="hamcontent">
-              <button class="closehambtn">
-                <i class="fa-regular fa-circle-xmark"></i>
-              </button>
-              <a href="#homeSec">
-                <li class="navitems">Home</li>
-              </a>
-              <a href="#menuSec">
-                <li class="navitems">Menu</li>
-              </a>
-              <a href="#aboutSec">
-                <li class="navitems">About Us</li>
-              </a>
-              <!-- <a href="#productSec">
-                <li class="navitems">Products</li>
-              </a> -->
-              <a href="#reviewSec">
-                <li class="navitems">Reviews</li>
-              </a>
-              <button class="login">
-                <a href="/public/markup files/login.html">
-                  Log in &nbsp;<i class="fa-solid fa-user-tie"></i
-                ></a>
-              </button>
-
-              <button class="logout" onclick="logoutFun()">
-                  Log out &nbsp;<i class="fa-solid fa-user-tie"></i
-                >
-              </button>
-
-            </div>
-          </div>
-        </nav>
-      </header>
-      <main>
-        <div class="lefthome" data-scroll data-scroll-speed="1" data-scroll-direction="horizontal">
-          <span class="homehead">
-            <!-- Tailor Shop &nbsp; -->     
-            Precision in Every Stitch
-            <img src="/img/sewing.png" height="35" alt="" />
-          </span>
-          <p class="description">
-            Your style journey begins with us. We believe in collaboration,
-            working closely with you to bring your sartorial dreams to life.
-            Your satisfaction is our ultimate goal.
-          </p>
-          <div class="btnsHome">
-            <button class="products">
-              <a href="#aboutSec">
-                More about us &nbsp;<i class="ri-search-eye-line"></i
-              ></a>
-            </button>
-            <button class="menu">
-              <a href="#menuSec">
-                More menu &nbsp;<i class="ri-menu-3-line"></i
-              ></a>
-            </button>
-          </div>
-        </div>
-        <div class="righthome" data-scroll data-scroll-speed="-2" data-scroll-direction="horizontal">
-          <div class="demoimgbox">
-            <img src="/img/img2.png" alt="demoimg" />
-          </div>
-        </div>
-      </main>
-    </section>
-
-    <section class="menuSec" id="menuSec">
-      <div class="menubox">
-        <h2 class="menuhead">Our Menu</h2>
-        <div class="menuitembox">
-          <div class="buttons" style="width: 100%; text-align: center;">
-            <button title=" More products availabe now!" id="productsBtn">
-              <a href="/public/markup files/products.html" target="_blank"><i class="ri-apps-2-add-line"></i></a>
-            </button>      
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================card======== -->
-    <div class="cardContainer">
-        
-      <div id="card">
-          <!-- ===========data is comming from menu.js file ========= -->
-        </div>
-      </div>
-  
-    <!-- ================================================/card============================ -->
-
-    <section class="aboutSec" id="aboutSec">
-      <div class="aboutbox">
-        <h2 class="abouthead">
-          About Us &nbsp;<i class="fa-solid fa-users"></i>
-        </h2>
-        <div class="aboutdivision">
-          <div class="leftabout" data-scroll data-scroll-speed=".7" data-scroll-direction="horizontal">
-            <img src="/img/img4.jfif" alt="aboutusimage" />
-          </div>
-          <div class="rightabout">
-            <span>What Make out Clothes Special ?</span>
-            <p class="aboutdetails">
-              "Fashion that lasts, our pieces are created to stand the test of
-              time with classic style."
-            </p>
-            <button class="learnmoreabout">
-              <a href="/public/markup files/about.html" target="_blank">
-                Learn More &nbsp;<i class="ri-search-eye-line"></i
-              ></a>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- 
-    <section class="productSec" id="productSec">
-      <div class="productbox">
-        <h2 class="producthead">
-          Our Products &nbsp;<i class="ri-shirt-fill"></i>
-        </h2>
-        <div class="productitembox">
-          <!-- ////second comment
-           <div class="productitems">
-            <img src="/img/img2.png" alt="" />
-            <div class="productbottom">
-              <h4 class="productname"> </h4>
-              <span class="ruppy"> INR : 800 </span>
-              <button class="addcartbtn">
-                Add to cart &nbsp;<i class="ri-shopping-cart-2-line"></i>
-              </button>
-            </div>
-          </div>
-
-          <div class="productitems">
-            <img src="https://www.othingstodo.com/wp-content/uploads/2022/07/Long-sleeve-shirts-traditonal-dress-of-haryana.jpg" alt="" />
-            <div class="productbottom">
-              <h4 class="productname">Long sleeve shirts</h4>
-              <span class="ruppy"> INR : 800 </span>
-              <button class="addcartbtn">
-                Add to cart &nbsp;<i class="ri-shopping-cart-2-line"></i>
-              </button>
-            </div>
-          </div>
-          <div class="productitems">
-            <img src="/img/img2.png" alt="" />
-            <div class="productbottom">
-              <h4 class="productname">item no. 2</h4>
-              <span class="ruppy"> INR : 800 </span>
-              <button class="addcartbtn">
-                Add to cart &nbsp;<i class="ri-shopping-cart-2-line"></i>
-              </button>
-            </div>
-          </div>
-          <div class="productitems">
-            <img src="/img/img2.png" alt="" />
-            <div class="productbottom">
-              <h4 class="productname">item no. 2</h4>
-              <span class="ruppy"> INR : 800 </span>
-              <button class="addcartbtn">
-                Add to cart &nbsp;<i class="ri-shopping-cart-2-line"></i>
-              </button>
-            </div>
-          </div> ///second comment done now//////
-        </div>
-      </div>
-    </section> -->
-
-    <section class="reviewSec" id="reviewSec">
-      <div class="reviewbox">
-        <h2 class="reviewhead">
-          Customer's Reviews &nbsp; <i class="ri-message-3-line"></i>
-        </h2>
-        <div class="reviewitembox">
-          <!-- Items will comes through js  -->
-        </div>
-      </div>
-      <button class="morereviews">more</button>
-    </section>
-
-    <!-- footer is  under working -->
-    <section id="footer">
-      <div class="title-text">
-        <!-- <p>contact</p> -->
-        <h1>&nbsp; Visit Shop Today <i class="ri-store-3-fill"></i></h1>
-      </div>
-
-      <div class="footer-row">
-        <div class="footer-left">
-          <h1>opening hours</h1>
-          <p><i class="fa fa-clock-o"></i>Monday to Saturday -9am to 9pm</p>
-          <!-- <p><i class="fa fa-clock-o"></i>Saturday to Sunday -8am to 11pm</p> -->
-        </div>
-        <div class="footer-right">
-          <h1>get in touch</h1>
-          <p>
-            Bahu Akbarpu, Rohtak, HARYANA (INDIA)
-            <i class="fa fa-map-marker"></i>
-          </p>
-          <p title="Gmail ID">
-            <a href="mailto:kkharoliya20@gmail.com">kkharoliya20@gmail.com</a> <i class="fa fa-paper-plane"></i>
-          </p>
-          <p title="Phone no.">+919728541543<i class="fa fa-phone"></i></p>
-        </div>
-      </div>
-
-      <div class="social-links">
-        <a href="https://facebook.com/kuldeep.kharoliya.144/" target="_blank"
-          ><i class="fa fa-facebook"></i
-        ></a>
-        <a href="https://instagram.com/kharoliya_01/" target="_blank"
-          ><i class="fa fa-instagram"></i
-        ></a>
-        <a href="https://wa.me/+919728541543" target="_blank">
-          <i class="fa fa-whatsapp"> </i>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <img src="/img/clothing.png" alt="" width="36" height="36" />
+          <span>Mr. Tailor</span>
         </a>
-        <a href="https://t.me/Kharoliya01" target="_blank"
-          ><i class="fa fa-telegram"></i
-        ></a>
-        <!-- <i class="fa fa-youtube-play"></i> -->
-        <p>Copyright MR. KUMAR @ APRIL, 2024</p>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <i class="ri-menu-3-line" aria-hidden="true"></i>
+          <span class="visually-hidden">Toggle menu</span>
+        </button>
+        <div class="nav-links" id="primary-nav">
+          <a href="#home">Home</a>
+          <a href="#work">Popular Products</a>
+          <a href="catalog.html">All Products</a>
+          <a href="#about">About</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-primary nav-cta" href="https://wa.me/919728541543" target="_blank" rel="noopener">
+            WhatsApp Us <i class="ri-whatsapp-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section hero" id="home">
+        <div class="section-inner">
+          <div class="hero-content">
+            <h1>Clothes Made Just for You</h1>
+            <p>
+              We make shirts, trousers, and suits that fit you well. Tell us
+              what you want, and we will make it for you.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="catalog.html">
+                See All Products <i class="ri-apps-2-line" aria-hidden="true"></i>
+              </a>
+              <a class="btn btn-secondary" href="https://wa.me/919728541543" target="_blank" rel="noopener">
+                WhatsApp Us <i class="ri-whatsapp-line" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img src="/img/img2.png" alt="Clothes made by us" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-inner">
+          <div class="section-head">
+            <p class="section-eyebrow">What We Make</p>
+            <h2>Popular Products</h2>
+            <p>Here are a few things we have made recently.</p>
+          </div>
+          <ul class="catalog-grid" data-catalog-preview></ul>
+          <div class="section-foot">
+            <a class="btn btn-secondary" href="catalog.html">
+              See All Products <i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-inner">
+          <div class="about-image">
+            <img src="/img/img4.jfif" alt="Cloth and sewing tools" />
+          </div>
+          <div class="about-content">
+            <div class="section-head">
+              <p class="section-eyebrow">About Us</p>
+              <h2>What Makes Our Clothes Special?</h2>
+            </div>
+            <p>
+              We make clothes that stay in style for years. You tell us what
+              you like, and we make it just for you. We use good, comfortable
+              cloth that lasts a long time.
+            </p>
+            <p class="about-location">
+              <i class="ri-map-pin-line" aria-hidden="true"></i>
+              Bahu Akbarpur, Rohtak, Haryana, India
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimonials">
+        <div class="section-inner">
+          <div class="section-head">
+            <p class="section-eyebrow">Reviews</p>
+            <h2>What Customers Say</h2>
+          </div>
+          <ul class="testimonial-grid" data-testimonials-grid></ul>
+          <div class="section-foot">
+            <button type="button" class="btn btn-secondary" data-testimonials-toggle>
+              Show more
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Mr. Tailor</h2>
+          <p>Custom-made clothes, made to fit you.</p>
+          <a class="btn btn-primary" href="https://wa.me/919728541543" target="_blank" rel="noopener">
+            <i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp Us
+          </a>
+        </div>
+        <div class="footer-col">
+          <h3>Opening Hours</h3>
+          <p><i class="ri-time-line" aria-hidden="true"></i> Monday – Saturday, 9am – 9pm</p>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p><i class="ri-map-pin-line" aria-hidden="true"></i> Bahu Akbarpur, Rohtak, Haryana, India</p>
+          <p>
+            <i class="ri-mail-line" aria-hidden="true"></i>
+            <a href="mailto:kkharoliya20@gmail.com">kkharoliya20@gmail.com</a>
+          </p>
+          <p><i class="ri-phone-line" aria-hidden="true"></i> +91 97285 41543</p>
+        </div>
       </div>
-    </section>
-    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
-    <script
-      src="https://kit.fontawesome.com/5a2806fb6d.js"
-      crossorigin="anonymous"
-    ></script>
-    <script src="/public/scripts/script.js"></script>
-    <script src="/public/scripts/global.js"></script>
-    <script src="/public/scripts/menu.js"></script>
-    <script src="/public/scripts/review.js"></script>
+      <div class="footer-social">
+        <a href="https://facebook.com/kuldeep.kharoliya.144/" target="_blank" rel="noopener" aria-label="Facebook">
+          <i class="ri-facebook-fill" aria-hidden="true"></i>
+        </a>
+        <a href="https://instagram.com/kharoliya_01/" target="_blank" rel="noopener" aria-label="Instagram">
+          <i class="ri-instagram-line" aria-hidden="true"></i>
+        </a>
+        <a href="https://wa.me/919728541543" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <i class="ri-whatsapp-line" aria-hidden="true"></i>
+        </a>
+        <a href="https://t.me/Kharoliya01" target="_blank" rel="noopener" aria-label="Telegram">
+          <i class="ri-telegram-line" aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="footer-copyright">© Mr. Tailor. All rights reserved.</p>
+    </footer>
+
+    <dialog id="item-dialog" class="item-dialog">
+      <form method="dialog" class="item-dialog-close">
+        <button type="submit" aria-label="Close">
+          <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+      </form>
+      <div class="item-dialog-body"></div>
+    </dialog>
+
+    <script type="module" src="/public/scripts/home.js"></script>
   </body>
 </html>

@@ -1,0 +1,148 @@
+.hero {
+  padding-top: calc(var(--nav-height) + var(--space-7));
+}
+
+.hero .section-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--space-7);
+}
+
+.hero-content h1 {
+  font-size: var(--step-2xl);
+}
+
+.hero-content p {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--step-md);
+  max-width: 46ch;
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+}
+
+.section-foot {
+  margin-top: var(--space-6);
+}
+
+/* cap the home page preview grid at 3 columns; the full catalog page keeps
+   base.css's auto-fill behavior */
+[data-catalog-preview] {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.about .section-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: var(--space-7);
+}
+
+.about-image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-content p {
+  color: var(--color-text-muted);
+  font-size: var(--step-md);
+  margin-bottom: var(--space-4);
+}
+
+.about-location {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 600;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-5);
+}
+
+.testimonial-card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.testimonial-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-header > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-name {
+  font-weight: 600;
+}
+
+.testimonial-badge {
+  font-size: var(--step-sm);
+  color: var(--color-text-muted);
+}
+
+.testimonial-rating {
+  color: var(--color-accent);
+  font-size: var(--step-sm);
+  margin-bottom: var(--space-2);
+}
+
+.testimonial-message {
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 900px) {
+  [data-catalog-preview] {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .hero .section-inner,
+  .about .section-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 600px) {
+  [data-catalog-preview] {
+    grid-template-columns: 1fr;
+  }
+}

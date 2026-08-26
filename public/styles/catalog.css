@@ -1,0 +1,8 @@
+.catalog-hero {
+  padding-top: calc(var(--nav-height) + var(--space-6));
+  padding-bottom: var(--space-3);
+}
+
+.catalog-hero .section-head {
+  max-width: 640px;
+}
