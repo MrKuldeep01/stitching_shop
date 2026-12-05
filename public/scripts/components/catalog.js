@@ -10,7 +10,7 @@ function cardMarkup(item, index) {
       aria-label="View details for ${item.name}"
     >
       <div class="catalog-card-img">
-        <img src="${item.image}" alt="${item.name}" loading="lazy" />
+        <img src="${item.image}" alt="${item.name}" loading="lazy" decoding="async" />
       </div>
       <div class="catalog-card-body">
         <p class="catalog-card-category">${item.category}</p>

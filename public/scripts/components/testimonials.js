@@ -10,7 +10,7 @@ function cardMarkup(testimonial) {
   return `
     <li class="testimonial-card">
       <div class="testimonial-header">
-        <img src="${testimonial.image}" alt="${testimonial.name}" class="testimonial-avatar" />
+        <img src="${testimonial.image}" alt="${testimonial.name}" class="testimonial-avatar" width="44" height="44" loading="lazy" decoding="async" />
         <div>
           <span class="testimonial-name">${testimonial.name}</span>
           <span class="testimonial-badge">Verified Customer</span>
