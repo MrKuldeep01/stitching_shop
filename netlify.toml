@@ -1,2 +1,8 @@
 [build]
   publish = "."
+
+# Let browsers reuse images for a week instead of re-checking on every visit.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
